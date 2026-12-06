@@ -166,7 +166,7 @@ export function upstreamHealthStatus() {
  * @param {object} init fetch init (method/headers/body/signal…)
  * @param {object} [opts]
  * @param {string} [opts.label]       nhãn health (vd 'finserver')
- * @param {number} [opts.timeoutMs]   mặc định 20s; 0 = không giới hạn (SSE)
+ * @param {number} [opts.timeoutMs]   mặc định 30s; 0 = không giới hạn (SSE)
  * @param {number} [opts.retries]     số lần retry thêm (mặc định 1) — chỉ khi
  *                                    lỗi pha kết nối, không retry lỗi giữa
  *                                    stream vì upstream có thể đã thực thi
@@ -174,7 +174,7 @@ export function upstreamHealthStatus() {
  */
 export async function fetchUpstream(url, init = {}, opts = {}) {
   const label = opts.label || new URL(url).host;
-  const timeoutMs = opts.timeoutMs === undefined ? 20 * 1000 : opts.timeoutMs;
+  const timeoutMs = opts.timeoutMs === undefined ? 30 * 1000 : opts.timeoutMs;
   const retries = opts.retries === undefined ? 1 : opts.retries;
 
   let lastErr;

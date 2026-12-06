@@ -10,16 +10,16 @@ import { PARTNER_CODE } from '../lib/embed';
 export default function CompanyPage() {
   return (
     <PageScaffold
-      title="Widget chi tiết doanh nghiệp (comp-*)"
+      title="Widget chi tiết doanh nghiệp & TradingView (comp-*)"
       intro={
         <>
           Nhóm widget gắn theo <strong>mã chứng khoán</strong> — truyền{' '}
           <code>symbol: 'FPT'</code> khi mount, đổi lúc chạy bằng{' '}
-          <code>handle.setProps({'{ symbol: "VCB" }'})</code>. Cùng khối nội dung
-          với popup "Chi tiết cổ phiếu" trong app AUTOFIN, nhưng nhúng inline
-          thẳng vào trang đối tác. Riêng <code>overlay-stock-detail</code> giữ
-          hành vi overlay gốc: mount là tự mở drawer Chi tiết cổ phiếu (bên
-          trong widget), khối host chỉ hiển thị trạng thái.
+          <code>handle.setProps({'{ symbol: "VCB" }'})</code>. Bao gồm{' '}
+          <code>comp-stock-detail</code>, <code>comp-trading-view</code>,{' '}
+          <code>comp-financials</code>, <code>comp-shareholders</code>,{' '}
+          <code>comp-profile</code>, <code>comp-news</code> và{' '}
+          <code>overlay-stock-detail</code>.
         </>
       }
     >
@@ -28,6 +28,12 @@ export default function CompanyPage() {
         partnerCode={PARTNER_CODE}
         symbol="FPT"
         height={720}
+      />
+      <WidgetHost
+        productId="comp-trading-view"
+        partnerCode={PARTNER_CODE}
+        symbol="FPT"
+        height={600}
       />
       <WidgetHost
         productId="comp-financials"

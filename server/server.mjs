@@ -365,7 +365,7 @@ app.all('/api/*', async (req, res) => {
     return fetchUpstream(
       upstreamUrl,
       { method: req.method, headers: buildHeaders(token), body },
-      { label: 'finserver', timeoutMs: 20 * 1000, retries: 1 }
+      { label: 'finserver', timeoutMs: 30 * 1000, retries: 1 }
     );
   };
 
