@@ -5,9 +5,21 @@
 import { API_BASE, PARTNER_CODE } from './embed';
 
 /** Chiều cao mặc định theo product — mirror EMBED_WIDGET_DEFAULT_HEIGHT bên
- *  WebApp (comp-stock-detail 720, overlay-index/industry-detail 900). */
+ *  WebApp (comp-stock-detail 720, comp-trading-view 600, comp-report-* 500, overlay-index/industry-detail 900). */
 const DEFAULT_HEIGHT: Record<string, number> = {
+  'menu-board': 760,
   'comp-stock-detail': 720,
+  'comp-trading-view': 600,
+  'comp-report-smart-money': 500,
+  'comp-report-top-stocks': 500,
+  'comp-report-active-buysell': 500,
+  'comp-report-volume': 500,
+  'comp-report-sector-group': 500,
+  'comp-report-rrg-industry': 500,
+  'comp-report-correlates-indust': 500,
+  'comp-report-top-sym-indust': 500,
+  'comp-report-impact': 500,
+  'comp-report-stock-trend': 500,
   'overlay-index-detail': 900,
   'overlay-industry-detail': 900,
 };

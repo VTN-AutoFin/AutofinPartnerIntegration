@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import HomePage from './pages/HomePage';
+import AllWidgetsPage from './pages/AllWidgetsPage';
 import DerivativesPage from './pages/DerivativesPage';
 import SignalsPage from './pages/SignalsPage';
 import BoardPage from './pages/BoardPage';
@@ -18,6 +19,7 @@ export default function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route index element={<HomePage />} />
+          <Route path="/all-widgets" element={<AllWidgetsPage />} />
           <Route path="/derivatives" element={<DerivativesPage />} />
           <Route path="/signals" element={<SignalsPage />} />
           <Route path="/board" element={<BoardPage />} />

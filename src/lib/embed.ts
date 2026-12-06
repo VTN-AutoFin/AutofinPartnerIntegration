@@ -21,6 +21,17 @@ export type EmbedProductId =
   | 'comp-shareholders'
   | 'comp-profile'
   | 'comp-news'
+  | 'comp-trading-view'
+  | 'comp-report-smart-money'
+  | 'comp-report-top-stocks'
+  | 'comp-report-active-buysell'
+  | 'comp-report-volume'
+  | 'comp-report-sector-group'
+  | 'comp-report-rrg-industry'
+  | 'comp-report-correlates-indust'
+  | 'comp-report-top-sym-indust'
+  | 'comp-report-impact'
+  | 'comp-report-stock-trend'
   | 'overlay-stock-detail'
   | 'overlay-index-detail'
   | 'overlay-industry-detail'
@@ -74,7 +85,7 @@ export type AutofinEmbedMountOptions = {
   partnerCode: string;
   dataProviderId?: string;
   /** Mã chứng khoán cho widget theo mã (comp-stock-detail, comp-financials,
-   *  comp-shareholders, comp-profile, comp-news, overlay-stock-detail).
+   *  comp-shareholders, comp-profile, comp-news, comp-trading-view, overlay-stock-detail).
    *  overlay-index-detail / overlay-industry-detail: id chỉ số/ngành
    *  (VNINDEX / INDUST_ALL). Đổi lúc chạy: handle.setProps({ symbol: 'VCB' }). */
   symbol?: string;
